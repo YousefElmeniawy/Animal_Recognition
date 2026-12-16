@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Animal Pattern Recognition Agent
 
 مشروع تعليمي لتصنيف صور الحيوانات باستخدام مفاهيم **Pattern Recognition** التقليدية قبل استخدام Deep Learning. يعتمد baseline على `HOG + Color Histograms + LBP`، ثم يدرّب ويقارن `DummyClassifier` و`k-NN` و`Gaussian Naive Bayes` و`Decision Tree` و`Linear/RBF SVM` و`Logistic Regression` و`Random Forest`.
@@ -130,3 +131,6 @@ python -m streamlit run src\\app.py
 ```
 
 تبدأ الواجهة تلقائيًا من `models/animal_agent_transfer.joblib`. النموذج مدرب حاليًا على `cat` و`dog` فقط. إضافة فئات أخرى تحتاج صورًا كافية لكل فئة ثم إعادة التدريب.
+=======
+# Animal_Recognition
+>>>>>>> 46108c9d3fe75fa747eeba0d9acd51a1a3efb798
